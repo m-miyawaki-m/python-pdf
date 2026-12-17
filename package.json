@@ -1,0 +1,22 @@
+{
+  "name": "pdf-tool",
+  "version": "1.0.0",
+  "description": "PDF を 1 ページずつ分割、または各ページを PNG に変換する CLI ツール",
+  "type": "module",
+  "bin": {
+    "pdf-tool": "pdf-tool.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438"
+  }
+}
